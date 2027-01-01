@@ -7,7 +7,7 @@ Sitio estático en español sobre rally, carreras off-road y rutas. No necesita 
 
 ## Publicar
 
-El proyecto está preparado para alojarse en GitHub Pages. En el repositorio, abre **Settings → Pages**, elige **Deploy from a branch**, selecciona `main` y la carpeta `/(root)`, y guarda.
+El sitio está publicado con GitHub Pages desde la rama `main`: [abrir TIERRA BRAVA](https://joaquin114jc.github.io/rally-offroad/).
 
 ## Fotografías y licencias
 
