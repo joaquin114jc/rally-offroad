@@ -1,5 +1,8 @@
 # Tierra Brava
 
+**Sitio oficial:** [TIERRA BRAVA](https://joaquin114jc.github.io/rally-offroad/)
+**Diseño y desarrollo:** Samuel Castillo
+
 Sitio estático en español sobre rally, carreras off-road y rutas. No necesita instalar dependencias: abre `index.html` en un navegador o sirve esta carpeta con un servidor web.
 
 ## Publicar
